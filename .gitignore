@@ -1,0 +1,13 @@
+# jana-wolf local ignores (2e8585)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
+.coverage
+.ruff_cache/
